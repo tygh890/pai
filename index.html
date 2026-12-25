@@ -14,6 +14,10 @@
 
   <br>
   <a href="thedataset3550.json">The Data</a>
+  <br>
+  <a href="thetrainset2662.json">The Data</a>
+  <br>
+  <a href="thetestset888.json">The Data</a>
 
 
 <h1>Is the corn within half the pot area?</h1>
@@ -22,21 +26,9 @@
 <label>Corn (1–804)<input type="number" id="cn" min="1" max="804" value="200"><input type="range" id="cr" min="1" max="804" value="200" aria-label="Corn slider"></label>
 
 
-<main>
-<h1>Is the corn within half the pot area?</h1>
-<p>Set a pot diameter and a kernel count.</p>
-<label>Pot (16–32)<input type="number" id="pn" min="16" max="32" value="24"><input type="range" id="pr" min="16" max="32" value="24" aria-label="Pot slider"></label>
-<label>Corn (1–804)<input type="number" id="cn" min="1" max="804" value="200"><input type="range" id="cr" min="1" max="804" value="200" aria-label="Corn slider"></label>
-
-    
-<section aria-live="polite">
-
-<div>Model probability of label 1</div>
     
 <output id="prob"></output>
-<strong id="verdict"></strong>
-<div id="rule"></div>
-</section>
+<br><br><br>
     
 <p><small>p = sigmoid(−7.978745 + 0.730189·Pot − 0.040251·Corn). Test accuracy 97.6%. 
     Values outside the ranges are extrapolation.</small></p>
