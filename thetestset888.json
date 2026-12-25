@@ -1,0 +1,5330 @@
+[
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 2,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 3,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 7,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 9,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 14,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 15,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 23,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 25,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 27,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 30,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 33,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 39,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 40,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 48,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 52,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 61,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 80,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 81,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 84,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 87,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 97,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 101,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 102,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 103,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 106,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 109,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 111,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 112,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 114,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 118,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 119,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 123,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 128,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 129,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 131,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 132,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 148,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 157,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 159,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 163,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 164,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 165,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 169,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 172,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 178,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 181,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 182,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 188,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 190,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 16,
+    "Corn": 193,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 5,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 7,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 8,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 13,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 21,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 29,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 32,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 34,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 37,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 39,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 40,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 41,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 48,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 49,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 55,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 60,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 62,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 63,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 71,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 76,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 78,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 80,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 81,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 82,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 83,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 84,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 86,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 90,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 92,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 97,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 98,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 100,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 108,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 111,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 117,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 122,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 126,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 128,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 130,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 135,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 143,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 147,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 150,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 154,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 156,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 172,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 178,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 179,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 182,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 183,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 186,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 196,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 197,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 203,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 209,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 213,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 217,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 218,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 219,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 221,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 224,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 232,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 235,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 236,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 238,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 242,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 244,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 247,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 18,
+    "Corn": 249,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 2,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 4,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 14,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 15,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 18,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 19,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 37,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 41,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 43,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 56,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 57,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 61,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 63,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 67,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 68,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 71,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 81,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 82,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 87,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 88,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 92,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 96,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 101,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 112,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 117,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 120,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 131,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 149,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 150,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 152,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 156,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 163,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 170,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 171,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 172,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 179,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 180,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 182,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 190,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 192,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 193,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 197,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 198,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 199,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 207,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 211,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 212,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 215,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 216,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 220,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 222,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 227,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 233,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 241,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 246,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 258,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 266,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 267,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 271,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 277,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 280,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 290,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 297,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 20,
+    "Corn": 307,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 9,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 10,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 11,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 16,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 17,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 19,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 23,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 28,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 39,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 44,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 46,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 47,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 48,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 49,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 55,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 65,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 68,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 79,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 90,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 92,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 94,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 96,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 98,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 99,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 100,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 102,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 105,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 107,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 108,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 109,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 113,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 123,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 124,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 127,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 128,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 130,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 131,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 134,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 135,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 143,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 145,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 146,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 150,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 152,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 164,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 165,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 169,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 170,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 174,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 179,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 184,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 185,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 192,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 194,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 195,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 200,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 206,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 209,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 211,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 212,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 218,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 226,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 227,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 230,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 231,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 232,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 234,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 235,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 237,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 240,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 242,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 244,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 247,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 248,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 250,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 252,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 254,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 255,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 260,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 261,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 265,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 275,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 281,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 290,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 293,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 297,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 300,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 301,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 304,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 308,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 310,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 313,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 315,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 316,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 317,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 318,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 319,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 324,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 325,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 328,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 331,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 337,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 338,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 344,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 347,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 349,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 356,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 358,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 363,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 365,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 367,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 370,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 371,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 372,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 373,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 374,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 375,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 22,
+    "Corn": 377,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 6,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 14,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 19,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 20,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 22,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 27,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 37,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 52,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 54,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 63,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 67,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 74,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 75,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 78,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 80,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 82,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 84,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 87,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 91,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 96,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 102,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 111,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 114,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 118,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 123,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 126,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 128,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 129,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 136,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 137,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 138,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 140,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 144,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 147,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 151,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 161,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 171,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 172,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 179,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 180,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 183,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 188,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 190,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 192,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 196,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 204,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 205,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 207,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 208,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 212,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 218,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 224,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 227,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 228,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 229,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 230,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 234,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 236,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 241,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 245,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 246,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 249,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 256,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 260,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 267,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 274,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 281,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 284,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 285,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 290,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 292,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 300,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 303,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 305,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 307,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 317,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 322,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 333,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 334,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 335,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 338,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 343,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 345,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 346,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 362,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 364,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 365,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 368,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 369,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 381,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 383,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 389,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 402,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 404,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 406,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 408,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 410,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 415,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 418,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 420,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 424,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 428,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 429,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 444,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 447,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 449,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 24,
+    "Corn": 451,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 13,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 20,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 21,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 24,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 32,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 34,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 35,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 36,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 37,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 42,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 43,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 48,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 49,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 53,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 56,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 63,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 64,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 67,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 69,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 72,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 83,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 86,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 88,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 97,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 99,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 103,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 116,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 117,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 118,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 120,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 122,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 126,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 128,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 129,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 131,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 132,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 133,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 134,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 141,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 147,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 151,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 154,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 155,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 160,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 165,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 166,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 175,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 179,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 180,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 183,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 184,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 185,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 186,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 187,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 194,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 209,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 211,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 212,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 215,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 226,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 237,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 239,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 243,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 246,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 249,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 257,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 258,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 262,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 263,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 265,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 269,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 272,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 277,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 279,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 281,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 283,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 285,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 291,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 293,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 294,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 302,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 303,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 304,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 308,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 312,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 314,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 317,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 326,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 327,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 336,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 337,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 338,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 339,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 344,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 346,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 352,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 353,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 371,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 380,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 384,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 388,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 389,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 390,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 393,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 397,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 399,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 401,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 407,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 421,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 424,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 444,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 450,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 459,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 467,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 469,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 470,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 472,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 477,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 479,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 480,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 486,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 487,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 493,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 494,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 505,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 511,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 519,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 521,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 26,
+    "Corn": 529,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 5,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 7,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 11,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 31,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 36,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 37,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 42,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 45,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 51,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 52,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 57,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 66,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 69,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 72,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 74,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 75,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 77,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 78,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 79,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 82,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 84,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 90,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 92,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 95,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 102,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 103,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 104,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 106,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 114,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 121,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 124,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 129,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 131,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 133,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 136,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 138,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 140,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 141,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 146,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 151,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 153,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 159,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 163,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 167,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 168,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 169,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 176,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 180,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 181,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 185,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 188,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 193,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 203,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 204,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 208,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 227,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 228,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 230,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 231,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 234,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 240,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 241,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 242,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 245,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 248,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 255,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 260,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 262,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 264,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 279,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 280,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 283,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 288,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 294,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 295,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 296,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 305,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 307,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 308,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 310,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 311,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 312,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 313,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 323,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 329,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 335,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 340,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 342,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 347,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 351,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 353,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 354,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 357,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 364,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 365,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 369,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 373,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 375,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 379,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 391,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 392,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 403,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 406,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 412,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 414,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 418,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 422,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 431,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 437,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 439,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 440,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 444,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 449,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 454,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 462,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 467,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 468,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 470,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 473,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 479,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 481,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 487,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 489,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 491,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 495,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 497,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 502,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 503,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 513,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 516,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 522,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 524,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 531,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 532,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 534,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 539,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 541,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 546,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 548,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 551,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 554,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 557,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 562,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 568,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 569,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 572,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 573,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 578,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 579,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 581,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 585,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 587,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 589,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 590,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 593,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 601,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 604,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 605,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 609,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 610,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 611,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 612,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 613,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 28,
+    "Corn": 615,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 1,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 6,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 10,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 13,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 20,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 22,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 24,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 26,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 29,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 30,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 33,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 36,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 38,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 41,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 42,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 47,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 48,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 54,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 59,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 64,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 68,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 70,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 71,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 72,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 73,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 76,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 80,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 85,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 105,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 107,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 108,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 110,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 114,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 124,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 127,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 129,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 130,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 136,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 140,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 144,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 145,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 154,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 158,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 175,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 180,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 187,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 188,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 190,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 194,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 195,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 197,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 201,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 202,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 203,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 207,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 212,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 217,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 237,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 239,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 241,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 243,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 244,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 247,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 252,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 265,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 268,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 271,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 278,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 288,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 291,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 292,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 295,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 300,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 303,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 306,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 309,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 310,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 314,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 318,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 326,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 330,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 334,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 341,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 348,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 350,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 357,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 361,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 363,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 370,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 375,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 377,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 378,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 381,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 382,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 387,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 391,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 399,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 400,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 402,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 403,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 406,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 412,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 413,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 421,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 431,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 433,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 434,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 435,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 437,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 444,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 449,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 453,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 457,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 460,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 464,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 466,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 467,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 468,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 471,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 479,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 487,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 499,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 504,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 510,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 524,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 535,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 545,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 547,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 550,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 552,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 553,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 555,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 559,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 560,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 561,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 564,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 567,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 569,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 570,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 588,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 589,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 590,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 596,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 597,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 600,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 608,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 609,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 621,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 623,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 624,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 628,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 632,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 646,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 652,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 653,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 654,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 657,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 658,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 671,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 677,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 700,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 701,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 702,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 718,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 726,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 730,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 740,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 743,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 748,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 754,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 760,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 761,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 762,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 770,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 773,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 776,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 777,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 779,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 789,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 796,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 797,
+    "Label": 1
+  },
+  {
+    "Bias": 1,
+    "Pot": 32,
+    "Corn": 803,
+    "Label": 1
+  }
+]
