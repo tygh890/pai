@@ -22,6 +22,50 @@
 <label>Corn (1–804)<input type="number" id="cn" min="1" max="804" value="200"><input type="range" id="cr" min="1" max="804" value="200" aria-label="Corn slider"></label>
 
 
+<main>
+<h1>Is the corn within half the pot area?</h1>
+<p>Set a pot diameter and a kernel count.</p>
+<label>Pot (16–32)<input type="number" id="pn" min="16" max="32" value="24"><input type="range" id="pr" min="16" max="32" value="24" aria-label="Pot slider"></label>
+<label>Corn (1–804)<input type="number" id="cn" min="1" max="804" value="200"><input type="range" id="cr" min="1" max="804" value="200" aria-label="Corn slider"></label>
+
+    
+<section aria-live="polite">
+
+<div>Model probability of label 1</div>
+    
+<output id="prob"></output>
+<strong id="verdict"></strong>
+<div id="rule"></div>
+</section>
+    
+<p><small>p = sigmoid(−7.978745 + 0.730189·Pot − 0.040251·Corn). Test accuracy 97.6%. 
+    Values outside the ranges are extrapolation.</small></p>
+</main>
+
+        
+<script>
+const $=id=>document.getElementById(id);
+function show(){
+  const p=+$("pn").value,c=+$("cn").value;
+  if(!$("pn").value||!$("cn").value){$("prob").textContent="–";$("verdict").textContent=$("rule").textContent="";return;}
+  const q=1/(1+Math.exp(-(-7.978745+0.730189*p-0.040251*c)));
+  const half=Math.PI*p*p/8, yes=q>=0.5, truth=c<=half;
+  $("prob").textContent=(q*100).toFixed(1)+"%";
+  $("verdict").textContent="Model says "+(yes?"1: within half":"0: over half");
+  $("verdict").style.color=yes?"var(--yes)":"var(--no)";
+  $("rule").textContent="Exact rule: "+(truth?1:0)+" (half area = "+half.toFixed(1)+")"+(yes===truth?"":" · the model is wrong here");
+}
+for(const k of ["p","c"]){
+  $(k+"n").oninput=()=>{$(k+"r").value=$(k+"n").value;show()};
+  $(k+"r").oninput=()=>{$(k+"n").value=$(k+"r").value;show()};
+}
+show();
+</script>
+
+    
+
+
+    
   </body>
 </html>
 
